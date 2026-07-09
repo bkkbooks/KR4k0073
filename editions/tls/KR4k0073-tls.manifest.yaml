@@ -1,0 +1,164 @@
+canonical_identifier: bkk:krp/KR4k0073/tls/v1
+canonical_location: https://kanripo.org/bkk/KR4k0073/tls/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0073_001-tls.yaml, hash: 'sha256:bc2ddffd130b3952a7ea4574054b46754bd1bda1a7866f85c8f691e71482f4bf'}
+  - {seq: 2, filename: KR4k0073_002-tls.yaml, hash: 'sha256:6a59e3a4bfc1b8e57ab6b149ed1e40466db032c3fa3d7864b1b2e4bc77b6f1d1'}
+  - {seq: 3, filename: KR4k0073_003-tls.yaml, hash: 'sha256:845feccd3b35f16b03efc6c65654e648787b10786a2a4c1d64eb67fc88103f77'}
+  - {seq: 4, filename: KR4k0073_004-tls.yaml, hash: 'sha256:fb6a13361e585b704653c10c2e90fdd0b3e7d9e2951caadea6f345d5892e2ea3'}
+  - {seq: 5, filename: KR4k0073_005-tls.yaml, hash: 'sha256:e8ceae65940ebd7e436ebed29ecfb0c370dabe0b6d75d88c9efcdd8246ee4dcb'}
+  - {seq: 6, filename: KR4k0073_006-tls.yaml, hash: 'sha256:5201816b08f8a49f71e16215a0014e93f7f5423cf198d19f4c9eb2bdb73b2775'}
+  - {seq: 7, filename: KR4k0073_007-tls.yaml, hash: 'sha256:fa781cf1fa763c70d7117f85036675cb8d07dda808c05ca33a087e30f8078378'}
+  - {seq: 8, filename: KR4k0073_008-tls.yaml, hash: 'sha256:ccf22da723c55d827a735c6e53794aa63259b76eae4be32241c9e0b4a2231a93'}
+  - {seq: 9, filename: KR4k0073_009-tls.yaml, hash: 'sha256:9a890b4d24b1880a49ba1f72a83168650415ddb636e9c2ae7f6e2ec7fd499839'}
+  - {seq: 10, filename: KR4k0073_010-tls.yaml, hash: 'sha256:0fe9162ca22868a8534b83d86d5b9166151a6ae5c7a3a9e3003415c8e58b5ead'}
+  - {seq: 11, filename: KR4k0073_011-tls.yaml, hash: 'sha256:84d287ad2afc2b427f13015d1d709061c90e8cc128bc6cca261b299b4a18a219'}
+  - {seq: 12, filename: KR4k0073_012-tls.yaml, hash: 'sha256:2625d1b6468af5b309dcb3aeddbd43efb6ae77119e9c2df8c9aa778f82324edf'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0073_001-tls.markers.yaml, hash: 'sha256:2471a25175899963d6565e484f67800c3950472c89b68fc7b6b885323b1bf69c'}
+  - {seq: 2, role: markers, filename: assets/KR4k0073_002-tls.markers.yaml, hash: 'sha256:6a19c5dcae2444a80dbf199934852279d0582819470fd61deefa9db5062f031d'}
+  - {seq: 3, role: markers, filename: assets/KR4k0073_003-tls.markers.yaml, hash: 'sha256:98be9c46a6a068e82f6c7f5aa02706911e66bc726883b7533ad9a5f7c60c0935'}
+  - {seq: 4, role: markers, filename: assets/KR4k0073_004-tls.markers.yaml, hash: 'sha256:294b1e662cee3f150ec5e8ba552e805139cb642bc56e0aaa91d530f7ec1dc303'}
+  - {seq: 5, role: markers, filename: assets/KR4k0073_005-tls.markers.yaml, hash: 'sha256:1b4434949c42f2346ecfecfc0595f129af58189e3129c5c0d5f5d8c9c5650c29'}
+  - {seq: 6, role: markers, filename: assets/KR4k0073_006-tls.markers.yaml, hash: 'sha256:0c0e9df87a260a62f56588199efcca2f0b2005c60a6e0e307cd44c14ff26b3cc'}
+  - {seq: 7, role: markers, filename: assets/KR4k0073_007-tls.markers.yaml, hash: 'sha256:109a97d399c2f4bb3dafbba9ee42b9e9c7a8faec0f297d3cb462604cf860e3be'}
+  - {seq: 8, role: markers, filename: assets/KR4k0073_008-tls.markers.yaml, hash: 'sha256:b94cbc071d95e5f5c091b9ee844d47b7bb95ca3e4e790580086aec8b23e62a6e'}
+  - {seq: 9, role: markers, filename: assets/KR4k0073_009-tls.markers.yaml, hash: 'sha256:29882c47dba7ae04e728a3a6f5818fdbdcfd13991a63af3c5dc53574be0e1016'}
+  - {seq: 11, role: markers, filename: assets/KR4k0073_011-tls.markers.yaml, hash: 'sha256:1219537ea27127c97d42151603a2c7648815791641781c1b1e9b5980927bd9d0'}
+  - {seq: 12, role: markers, filename: assets/KR4k0073_012-tls.markers.yaml, hash: 'sha256:2be4b4bca2a68b4cd9e33d7a9f04929294eb54a9bc068171bc66eec0bfe4e388'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0073_tls_001-h
+    span:
+    - body
+    - 0
+    - 448
+  label: 一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0073_tls_002-h
+    span:
+    - body
+    - 0
+    - 28225
+  label: 二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0073_tls_003-h
+    span:
+    - body
+    - 0
+    - 19635
+  label: 三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0073_tls_004-h
+    span:
+    - body
+    - 0
+    - 18194
+  label: 四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0073_tls_005-h
+    span:
+    - body
+    - 0
+    - 20578
+  label: 五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0073_tls_006-h
+    span:
+    - body
+    - 0
+    - 17153
+  label: 六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0073_tls_007-h
+    span:
+    - body
+    - 0
+    - 23408
+  label: 七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4k0073_tls_008-h
+    span:
+    - body
+    - 0
+    - 24628
+  label: 八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4k0073_tls_009-h
+    span:
+    - body
+    - 0
+    - 18913
+  label: 九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4k0073_tls_010-h
+    span:
+    - body
+    - 0
+    - 1
+  label: 十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4k0073_tls_011-h
+    span:
+    - body
+    - 0
+    - 19426
+  label: 十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4k0073_tls_012-h
+    span:
+    - body
+    - 0
+    - 17788
+  label: 十二
+  type: section
+  level: 1
+metadata:
+  title: 醒世姻緣
+  identifiers:
+    krp: KR4k0073
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0073.xml
+  edition:
+    short: tls
+hash: sha256:9a0ac6a2eb231debf5130d94f9d78121c2bf728de9052bc1315f59099c80b12d

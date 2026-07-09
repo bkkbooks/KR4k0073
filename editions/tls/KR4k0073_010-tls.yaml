@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4k0073/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十
+  hash: sha256:fc7edd399a5c4b93723eb0c091bf64e56e24c30195c1519067c68513a4d2c8fb
+  markers:
+  - type: 'tls:head'
+    offset: 0
+    content: ''
+    id: KR4k0073_tls_010-h
+metadata:
+  title: 醒世姻緣
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0073.xml
+hash: sha256:0fe9162ca22868a8534b83d86d5b9166151a6ae5c7a3a9e3003415c8e58b5ead
